@@ -1,0 +1,20 @@
+{
+  "episodes_trained": 6000,
+  "seed": 42,
+  "train_mean_reward_first_100": -4.5,
+  "train_mean_reward_last_100": 9.307,
+  "trained_policy_eval": {
+    "mean_reward": 9.755,
+    "catch_rate": 1.0,
+    "breach_rate": 0.0,
+    "timeout_rate": 0.0,
+    "episodes": 500
+  },
+  "random_policy_eval": {
+    "mean_reward": -4.506,
+    "catch_rate": 0.308,
+    "breach_rate": 0.692,
+    "timeout_rate": 0.0,
+    "episodes": 500
+  }
+}
